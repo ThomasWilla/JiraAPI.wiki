@@ -35,6 +35,12 @@ Connect-Jira -BaseUrl "https://deinefirma.atlassian.net" -Email "du@firma.ch" -A
 | [Remove-JiraIssue](Remove-JiraIssue) | Issue löschen |
 | [Get-JiraComment](Get-JiraComment) | Kommentare eines Issues abrufen |
 | [Add-JiraComment](Add-JiraComment) | Kommentar zu einem Issue hinzufügen |
+| [Get-JiraWatcher](Get-JiraWatcher) | Watcher eines Issues abrufen |
+| [Add-JiraWatcher](Add-JiraWatcher) | Watcher zu einem Issue hinzufügen |
+| [Remove-JiraWatcher](Remove-JiraWatcher) | Watcher von einem Issue entfernen |
+| [Set-JiraAssignee](Set-JiraAssignee) | Issue einem Nutzer zuweisen |
+| [Remove-JiraAssignee](Remove-JiraAssignee) | Zuweisung eines Issues entfernen (unassigned) |
+| [Set-JiraReporter](Set-JiraReporter) | Reporter eines Issues setzen |
 | [ConvertTo-JiraADF](ConvertTo-JiraADF) | Reinen Text ins Atlassian Document Format (ADF) umwandeln |
 | [Set-JiraProxyConfig](Set-JiraProxyConfig) | Proxy-Profil in der Konfigurationsdatei anlegen/aktualisieren |
 
