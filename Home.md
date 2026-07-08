@@ -35,6 +35,7 @@ Connect-Jira -BaseUrl "https://deinefirma.atlassian.net" -Email "du@firma.ch" -A
 | [Remove-JiraIssue](Remove-JiraIssue) | Issue löschen |
 | [Get-JiraComment](Get-JiraComment) | Kommentare eines Issues abrufen |
 | [Add-JiraComment](Add-JiraComment) | Kommentar zu einem Issue hinzufügen |
+| [Get-JiraUser](Get-JiraUser) | Nutzer per Name/E-Mail suchen (liefert Account ID) oder per Account ID abrufen |
 | [Get-JiraWatcher](Get-JiraWatcher) | Watcher eines Issues abrufen |
 | [Add-JiraWatcher](Add-JiraWatcher) | Watcher zu einem Issue hinzufügen |
 | [Remove-JiraWatcher](Remove-JiraWatcher) | Watcher von einem Issue entfernen |
