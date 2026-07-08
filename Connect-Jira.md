@@ -25,7 +25,7 @@ Connect-Jira -BaseUrl <String> -ClientId <String> -ClientSecret <Object>
 
 | Parameter | Beschreibung |
 |---|---|
-| `-BaseUrl` | z.B. `https://deinedomain.atlassian.net`. |
+| `-BaseUrl` | z.B. `https://deinedomain.atlassian.net`. Ein angehängtes `/jira` (wie es z.B. in der Adresszeile des Jira-Cloud-Webinterfaces erscheint) wird automatisch entfernt. |
 | `-Email` | Atlassian-Account-E-Mail. Nur bei Basic Auth. |
 | `-ApiToken` | API-Token ([id.atlassian.com](https://id.atlassian.com/manage-profile/security/api-tokens)) als String oder SecureString. Nur bei Basic Auth. |
 | `-AccessToken` | OAuth2 Bearer Access Token als String, SecureString oder PSCredential (Token im Password-Feld). Alternativ zu `-Email`/`-ApiToken`. |
